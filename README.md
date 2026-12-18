@@ -4,9 +4,11 @@ A Venom-inspired dark mode toggle that takes over your page.
 
 I made this for [my portfolio](https://vishalkaithoju.com/). Click the toggle and the symbiote spreads across the screen, turning the page dark as it moves. Posted it on X, people liked it, so I’m sharing the code for anyone who wants to use it on their own site.
 
-![Black tendrils spread from the theme button across my portfolio, then pull back to reveal light mode.](assets/preview.gif)
+[![Black tendrils spread from the theme button across my portfolio, then pull back to reveal light mode.](assets/preview.gif)][video]
 
-[Live demo](https://vishalkaithoju.com/)
+[Live demo](https://vishalkaithoju.com/) · [Watch the video (1080p, 60 fps)][video]
+
+[video]: https://raw.githubusercontent.com/vishalx0707/symbiote/main/assets/Venom-X-1080p60.mp4
 
 Try the sun or moon button in the top-right corner.
 
@@ -72,4 +74,4 @@ From the repository folder, run `python -m http.server 8000` and open [localhost
 
 ## License
 
-The code is available under the [MIT License](LICENSE). The portfolio recording is for demonstration only.
+The code is available under the [MIT License](LICENSE). The preview GIF and video are for demonstration only.
