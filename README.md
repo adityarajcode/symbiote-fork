@@ -6,7 +6,7 @@ I made this for [my portfolio](https://vishalkaithoju.com/). Click the toggle an
 
 [![Black tendrils spread from the theme button across my portfolio, then pull back to reveal light mode.](assets/preview.gif)][video]
 
-[Live demo](https://vishalkaithoju.com/) · [Watch the video (1080p, 60 fps)][video]
+[Live demo](https://vishalkaithoju.com/) · [Download MP4 (1080p, 60 fps)][video]
 
 [video]: https://raw.githubusercontent.com/vishalx0707/symbiote/main/assets/Venom-X-1080p60.mp4
 
