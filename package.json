@@ -1,0 +1,46 @@
+{
+  "name": "symbiote-toggle",
+  "version": "1.0.0",
+  "description": "A reversible canvas transition for dark mode toggles, with reduced motion and cross-tab theme sync.",
+  "license": "MIT",
+  "author": "Vishal Kaithoju",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishalx0707/symbiote.git"
+  },
+  "homepage": "https://github.com/vishalx0707/symbiote#readme",
+  "bugs": "https://github.com/vishalx0707/symbiote/issues",
+  "keywords": [
+    "dark-mode",
+    "theme-toggle",
+    "canvas",
+    "animation",
+    "symbiote"
+  ],
+  "type": "module",
+  "main": "./symbiote.js",
+  "types": "./symbiote.d.ts",
+  "exports": {
+    ".": {
+      "types": "./symbiote.d.ts",
+      "import": "./symbiote.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "symbiote.js",
+    "symbiote.d.ts"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test test/*.test.js && tsc --strict --noEmit --module nodenext test/types.ts",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,24 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: npm run build
+      - name: Test the published entry point in an empty project
+        run: |
+          tarball=$(npm pack --silent)
+          mkdir "$RUNNER_TEMP/consumer"
+          npm install --prefix "$RUNNER_TEMP/consumer" --ignore-scripts "./$tarball"
+          cd "$RUNNER_TEMP/consumer"
+          node --input-type=module -e "import { symbiote } from 'symbiote-toggle'; import assert from 'node:assert/strict'; assert.equal(typeof symbiote, 'function')"
