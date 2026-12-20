@@ -14,28 +14,6 @@ Try the sun or moon button in the top-right corner.
 
 ## Use it on your site
 
-### npm
-
-The package is an ES module with TypeScript declarations and no runtime dependencies. Once published, install it with the following command.
-
-```sh
-npm install symbiote-toggle
-```
-
-Before the first release, run `npm pack` in a checkout and install the resulting file in your app with `npm install /path/to/symbiote-toggle-1.0.0.tgz`.
-
-```js
-import { symbiote } from 'symbiote-toggle'
-
-// Run in the browser after the button mounts.
-const theme = symbiote('#theme')
-// Call theme.destroy() when the button unmounts.
-```
-
-Use the button and theme styles below with either installation method.
-
-### Plain HTML
-
 Save [symbiote.js](https://raw.githubusercontent.com/vishalx0707/symbiote/main/symbiote.js) next to your HTML file. It’s a single JavaScript module with no dependencies.
 
 ```html
@@ -94,7 +72,7 @@ With reduced motion enabled, the theme switches instantly. Scrolling, resizing, 
 
 From the repository folder, run `python3 -m http.server 3000` and open [localhost:3000](http://localhost:3000/).
 
-To deploy on Vercel or another static host, use Node.js 24, install with `npm ci`, build with `npm run build` and serve `dist/`. The demo uses relative paths and works under a subdirectory. To preview the build locally, run `python3 -m http.server 3000 --directory dist`.
+To put the demo online, copy `index.html`, `symbiote.js` and `LICENSE` into the same folder on a static host. You can serve it from a subdirectory too.
 
 See [Contributing](https://github.com/vishalx0707/symbiote/blob/main/CONTRIBUTING.md) for browser tests and release instructions.
 
